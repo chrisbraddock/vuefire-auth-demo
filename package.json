@@ -4,6 +4,7 @@
   "description": "Firebase authentication example",
   "main": "index.js",
   "scripts": {
+    "build": "echo \"This project does not require a build step\"",
     "dev": "lite-server"
   },
   "author": "Chris Braddock (braddock.chris@gmail.com)",
